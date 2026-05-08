@@ -1,0 +1,97 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-5);
+}
+
+@media (max-width: 1100px) {
+  .statsGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .statsGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.chartsRow {
+  display: grid;
+  grid-template-columns: 1fr 380px;
+  gap: var(--space-5);
+}
+
+@media (max-width: 960px) {
+  .chartsRow {
+    grid-template-columns: 1fr;
+  }
+}
+
+.barCard, .donutCard {
+  min-width: 0;
+}
+
+.bottomRow {
+  display: grid;
+  grid-template-columns: 1fr 340px;
+  gap: var(--space-5);
+}
+
+@media (max-width: 960px) {
+  .bottomRow {
+    grid-template-columns: 1fr;
+  }
+}
+
+.activityCard, .quickCard {
+  min-width: 0;
+}
+
+.quickStats {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+.quickItem {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.quickTop {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.quickLabel {
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.quickValue {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.quickTrack {
+  height: 6px;
+  background: var(--color-surface-hover);
+  border-radius: var(--radius-full);
+  overflow: hidden;
+}
+
+.quickBar {
+  height: 100%;
+  border-radius: var(--radius-full);
+  transition: width 0.4s ease;
+}
